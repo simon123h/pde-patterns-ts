@@ -13,14 +13,14 @@
     "check": "npm run typecheck && npm test"
   },
   "dependencies": {
-    "vue": "^3.5.44"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@webgpu/types": "^0.1.74",
     "typescript": "~5.9.3",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5",
-    "vue-tsc": "^3.3.14"
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
   }
 }
