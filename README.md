@@ -1,5 +1,7 @@
 # PDE Patterns
 
+[![CI](https://github.com/simon123h/pde-patterns-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/simon123h/pde-patterns-ts/actions/workflows/ci.yml)
+
 Real-time simulation of pattern-forming PDEs in two space dimensions, running entirely in the
 browser on the GPU (WebGPU). Pseudospectral discretization on a periodic domain, exponential
 time integration (ETDRK4), written in TypeScript with a Vue 3 front end.
